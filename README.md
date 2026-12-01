@@ -31,9 +31,9 @@ From system-level programming to rapid prototyping, these are the tools I love u
 Check out my GitHub progress — it's a work in progress, but you’ll see the languages I’ve touched, my current stats, and a glimpse into my journey so far.
 
 <div style="display: flex; justify-content: flex-start; gap: 20px;">
-  <img src="https://github-readme-stats.vercel.app/api?username=Pranay224&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=true&order=1" height="150" alt="stats graph" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=Pranay224&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=true&order=2" height="150" alt="languages graph" />
-  <img src="https://streak-stats.demolab.com?user=Pranay224&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5&order=3" height="150" alt="streak graph"  />
+  <img src="https://github-readme-stats.vercel.app/api?username=pl4in&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=true&order=1" height="150" alt="stats graph" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=pl4in&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=true&order=2" height="150" alt="languages graph" />
+  <img src="https://streak-stats.demolab.com?user=pl4in&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5&order=3" height="150" alt="streak graph"  />
 </div>
 
 ## Let's Connect
@@ -51,8 +51,8 @@ Who knew contributions could be this fun? Pac-Man here helps in keeping track of
 
 <div style="display: flex; justify-content: flex-start;">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Pranay224/Pranay224/output/pacman-contribution-graph-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Pranay224/Pranay224/output/pacman-contribution-graph.svg">
-    <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/Pranay224/Pranay224/output/pacman-contribution-graph.svg" style="border-radius: 10px;"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pl4in/pl4in/output/pacman-contribution-graph-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/pl4in/pl4in/output/pacman-contribution-graph.svg">
+    <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/pl4in/pl4in/output/pacman-contribution-graph.svg" style="border-radius: 10px;"/>
   </picture>
 </div>
